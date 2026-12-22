@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shantanudey1.github.io/shantanu-portfolio/sitemap.xml
