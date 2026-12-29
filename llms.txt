@@ -1,6 +1,6 @@
 # Shantanu Dey — Portfolio
 
-> Portfolio of Shantanu Dey, a CSE undergraduate at North South University (NSU) in Dhaka, Bangladesh, building real products with AI tools on the road to becoming an AI engineer.
+> Shantanu Dey (GitHub: ShantanuDey1) is a CSE undergraduate at North South University, Dhaka, Bangladesh. Projects: ZenType (Bangla typing practice), ScamShield BD (scam-message classification), n8n AI automation workflows, Team Changemakers Green Nexus algae panel.
 
 ## About
 
@@ -12,11 +12,11 @@
 
 ## Selected work
 
-- ZenType — a live Bengali typing test with practice, leaderboard, profile and settings: https://shantanudey1.github.io/ZenType/
-- ScamShield BD — scam-message classification built for NeuraHack 2026
+- ZenType — Bangla typing practice by Shantanu Dey, a live Bengali typing test with practice, leaderboard, profile and settings: https://shantanudey1.github.io/ZenType/
+- ScamShield BD — scam-message classification by Shantanu Dey, built for NeuraHack 2026 (Kaggle)
 - AI Automation Pipelines — n8n workflows for IoT data reporting and client onboarding
-- Ashforge — e-commerce prototype for gym clothing
-- Algae Panel Research — Team Changemakers sustainability research
+- Ashforge by Shantanu Dey — e-commerce prototype for gym clothing
+- Team Changemakers — Green Nexus Algae Panel (NSU) sustainability research
 - DoubleZero — e-commerce store with bKash and cash-on-delivery checkout
 
 ## Links
