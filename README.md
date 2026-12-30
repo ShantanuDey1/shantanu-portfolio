@@ -11,3 +11,7 @@ typing test, plus n8n automation and ML experiments.
 
 - GitHub: https://github.com/ShantanuDey1
 - LinkedIn: https://www.linkedin.com/in/its-shantanu-dey
+
+Featured work: ZenType (live Bengali typing test), ScamShield BD,
+AI automation pipelines, Ashforge, DoubleZero, and Team Changemakers
+sustainability research. Open to internships and freelance builds.
